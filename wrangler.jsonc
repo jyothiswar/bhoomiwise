@@ -1,0 +1,12 @@
+{
+  "name": "bhoomiwise",
+  "main": "src/entry.py",
+  "compatibility_date": "2026-12-13",
+  "compatibility_flags": ["python_workers"],
+  "assets": {
+    "directory": ".",
+    "binding": "ASSETS",
+    "run_worker_first": ["/api/*"]
+  }
+}
+

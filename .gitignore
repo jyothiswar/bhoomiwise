@@ -1,0 +1,9 @@
+.venv/
+.wrangler/
+__pycache__/
+*.py[cod]
+.env
+.env.*
+!.env.example
+.python-version
+
